@@ -1,0 +1,16 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# PHP
+/vendor/
+
+# Node (común en repos de alumnos)
+node_modules/
